@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MatúšBox | Doručovanie zásielok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Matúš<span>Box</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Domov</a></li>
+        <li><a href="#services">Služby</a></li>
+        <li><a href="#process">Ako to funguje</a></li>
+        <li><a href="#pricing">Cenník</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#track">Sledovať</a></li>
+        <li><a href="#order" class="btn btn-small">Objednať</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ DOMOV ============ -->
+    <section class="view" id="home">
+      <div class="hero container">
+        <p class="badge">📦 Doručujeme po celom Slovensku</p>
+        <h1>Doručíme to <span class="gradient-text" id="typed"></span><span class="cursor">|</span></h1>
+        <p class="hero-text">
+          Sme malá slovenská kuriérska firma. Vyzdvihneme zásielku u vás doma alebo vo firme
+          a doručíme ju priamo do rúk adresáta. Bez zbytočného čakania a s prehľadom o každom kroku cesty.
+        </p>
+        <div class="hero-buttons">
+          <a href="#order" class="btn">Objednať doručenie</a>
+          <a href="#track" class="btn btn-ghost">Sledovať zásielku</a>
+        </div>
+
+        <div class="stats">
+          <div><strong data-count="12">0</strong><span>Doručených balíkov</span></div>
+          <div><strong data-count="98">0</strong><span>% doručených včas</span></div>
+          <div><strong data-count="1">0</strong><span>Kuriérov v teréne</span></div>
+        </div>
+      </div>
+
+      <div class="container section">
+        <h2 class="section-title">O nás</h2>
+        <div class="split">
+          <div>
+            <p class="lead">
+              RýchloBox vznikol z jednoduchej myšlienky: doručovanie má byť rýchle, férové a pochopiteľné.
+              Začínali sme s jedným autom a dnes doručujeme každý deň stovky zásielok medzi mestami aj do malých obcí.
+            </p>
+            <p class="lead">
+              Nepoužívame skryté poplatky ani zložité tarify. Každá zásielka má vlastné číslo,
+              poistenie v cene a kuriéra, ktorý je dosiahnuteľný. Naši ľudia poznajú svoje trasy
+              a vedia, že za každým balíkom je človek, ktorý naň čaká.
+            </p>
+          </div>
+          <ul class="checklist">
+            <li><span>✓</span><div><strong>Doručenie v časovom okne</strong><p>Vyberieš si 2-hodinový interval, kedy ti to vyhovuje.</p></div></li>
+            <li><span>✓</span><div><strong>Poistenie v cene</strong><p>Každá zásielka je automaticky poistená bez príplatku.</p></div></li>
+            <li><span>✓</span><div><strong>Sledovanie zásielky</strong><p>Vidíš každý krok od vyzdvihnutia až po doručenie.</p></div></li>
+            <li><span>✓</span><div><strong>Ľudská podpora</strong><p>Na linke je človek, nie robot. Každý deň od 7:00 do 20:00.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLUŽBY ============ -->
+    <section class="view" id="services">
+      <div class="container section page-top">
+        <h2 class="section-title">Naše služby</h2>
+        <p class="section-sub">Vyber si rýchlosť a spôsob doručenia, ktorý ti vyhovuje.</p>
+        <div class="cards" id="servicesList"></div>
+      </div>
+    </section>
+
+    <!-- ============ AKO TO FUNGUJE ============ -->
+    <section class="view" id="process">
+      <div class="container section page-top">
+        <h2 class="section-title">Ako to funguje</h2>
+        <p class="section-sub">Štyri jednoduché kroky od objednávky po doručenie.</p>
+        <div class="steps" id="stepsList"></div>
+        <a href="#order" class="btn" style="margin-top:2.5rem">Vyskúšať objednávku</a>
+      </div>
+    </section>
+
+    <!-- ============ CENNÍK ============ -->
+    <section class="view" id="pricing">
+      <div class="container section page-top">
+        <h2 class="section-title">Cenník</h2>
+        <p class="section-sub" id="pricingSub"></p>
+        <div class="cards" id="pricingList"></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="view" id="faq">
+      <div class="container section page-top">
+        <h2 class="section-title">Časté otázky</h2>
+        <p class="section-sub">Niečo ti ešte nie je jasné? Možno je odpoveď tu.</p>
+        <div class="faq" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ============ SLEDOVANIE ============ -->
+    <section class="view" id="track">
+      <div class="container section page-top">
+        <h2 class="section-title">Sledovanie zásielky</h2>
+        <p class="section-sub">Zadaj číslo zásielky, ktoré si dostal po objednaní.</p>
+
+        <div class="panel">
+          <div class="track-row">
+            <input type="text" id="trackInput" placeholder="Napr. RB123456" autocomplete="off" />
+            <button class="btn" id="trackBtn" type="button">Sledovať</button>
+          </div>
+          <div class="track-result" id="trackResult"></div>
+        </div>
+
+        <div class="my-orders" id="myOrdersBox" hidden>
+          <div class="my-orders-head">
+            <h3>Moje objednávky</h3>
+            <button class="link-btn" id="clearOrders" type="button">Vymazať všetky</button>
+          </div>
+          <div id="myOrders"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OBJEDNÁVKA ============ -->
+    <section class="view" id="order">
+      <div class="container section page-top">
+        <h2 class="section-title">Objednať doručenie</h2>
+        <p class="section-sub">Vyplň formulár. Po odoslaní dostaneš číslo zásielky.</p>
+
+        <div class="order-layout" id="orderLayout">
+          <form class="form" id="orderForm" novalidate>
+            <h3>Balík</h3>
+            <select id="pkg"></select>
+            <label class="check"><input type="checkbox" id="cod" /> <span id="codLabel"></span></label>
+
+            <h3>Odosielateľ</h3>
+            <input type="text" id="name" placeholder="Tvoje meno" autocomplete="name" />
+            <div class="two">
+              <input type="email" id="email" placeholder="E-mail" autocomplete="email" />
+              <input type="tel" id="phone" placeholder="Telefón" autocomplete="tel" />
+            </div>
+            <input type="text" id="fromAddr" placeholder="Adresa vyzdvihnutia (ulica, mesto)" />
+
+            <h3>Príjemca</h3>
+            <input type="text" id="toName" placeholder="Meno príjemcu" />
+            <input type="text" id="toAddr" placeholder="Adresa doručenia (ulica, mesto)" />
+            <textarea id="note" rows="3" placeholder="Poznámka pre kuriéra (nepovinné)"></textarea>
+
+            <p class="form-error" id="formError"></p>
+            <button type="submit" class="btn">Odoslať objednávku</button>
+          </form>
+
+          <aside class="summary">
+            <h3>Zhrnutie</h3>
+            <div class="sum-row"><span id="sumName">Balík</span><strong id="sumBase">0,00 €</strong></div>
+            <div class="sum-row" id="sumCodRow" hidden><span>Dobierka</span><strong id="sumCod"></strong></div>
+            <div class="sum-total"><span>Spolu</span><strong id="sumTotal">0,00 €</strong></div>
+            <p class="muted-small" id="sumDesc"></p>
+          </aside>
+        </div>
+
+        <div class="done panel" id="orderDone" hidden>
+          <div class="done-icon">✓</div>
+          <h3>Objednávka prijatá!</h3>
+          <p>Číslo tvojej zásielky:</p>
+          <p class="code" id="doneCode"></p>
+          <p class="muted-small">Ulož si ho. Podľa neho zásielku nájdeš v sekcii Sledovať.</p>
+          <div class="hero-buttons" style="justify-content:center">
+            <button class="btn" id="doneTrack" type="button">Sledovať zásielku</button>
+            <button class="btn btn-ghost" id="doneNew" type="button">Nová objednávka</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> RýchloBox · info@rychlobox.sk · +421 900 000 000 · Po–Ne 7:00–20:00</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
